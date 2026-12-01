@@ -344,6 +344,7 @@ The tooling above is grounded in a fast-moving literature. Key anchors:
 - Applied LLMs - [*What We've Learned From A Year of Building with LLMs*](https://applied-llms.org/) - six practitioners' operational lessons, including why evals and tracing are where most teams under-invest.
 - Chip Huyen - [*Building LLM applications for production*](https://huyenchip.com/2023/04/11/llm-engineering.html).
 - Loop & Retry - [*Measuring agent failure in production*](https://loopandretry.github.io/posts/measuring-agent-failure-in-production/) - which signals actually surface a broken agent in prod, and why request-level success rates hide the failures that matter.
+- Sthambh - [*LLM Observability Metrics for Production: The 20-Metric Checklist*](https://www.sthambh.com/blog/llm-observability-metrics-production/) - 20 metrics in five groups: latency, cost, quality, safety and compliance, reliability and drift.
 
 ## Guides & Tools (Original)
 
