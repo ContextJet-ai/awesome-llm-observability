@@ -145,22 +145,22 @@ End-to-end tracing + dashboards for LLM/RAG/agent apps.
 
 | Tool | ⭐ | License | Description |
 |---|---|---|---|
-| 🔵 [Langfuse](https://github.com/langfuse/langfuse) | 38.0k | MIT (open-core) | AI engineering platform: tracing, evals, prompt mgmt, playground. The most widely adopted OSS LLM-obs platform. |
-| 🔵 [PostHog](https://github.com/PostHog/posthog) | 41.3k | MIT (open-core) | LLM analytics inside the product-analytics platform: traces, generations, cost and latency tied to the user and session that produced them; self-hostable. |
+| 🔵 [Langfuse](https://github.com/langfuse/langfuse) | 38.3k | MIT (open-core) | AI engineering platform: tracing, evals, prompt mgmt, playground. The most widely adopted OSS LLM-obs platform. |
+| 🔵 [PostHog](https://github.com/PostHog/posthog) | 41.4k | MIT (open-core) | LLM analytics inside the product-analytics platform: traces, generations, cost and latency tied to the user and session that produced them; self-hostable. |
 | 🔵 [SigNoz](https://github.com/SigNoz/signoz) | 32.8k | MIT (open-core) | OpenTelemetry-native APM that accepts GenAI spans from any OTel instrumentation; logs, metrics and traces in one backend, ClickHouse underneath. |
-| 🟢 [MLflow](https://github.com/mlflow/mlflow) | 29.0k | Apache-2.0 | The ML platform, now with first-class LLM/agent **tracing & evaluation**. |
-| 🟢 [Comet Opik](https://github.com/comet-ml/opik) | 23.5k | Apache-2.0 | Trace, evaluate & monitor LLM/RAG/agent apps; automated prompt optimization. |
-| 🔵 [OpenObserve](https://github.com/openobserve/openobserve) | 23.2k | AGPL-3.0 (open-core) | Single-binary backend for logs, metrics and traces, with an LLM observability view built on its OpenTelemetry trace ingest; stores data in object storage. |
+| 🟢 [MLflow](https://github.com/mlflow/mlflow) | 29.1k | Apache-2.0 | The ML platform, now with first-class LLM/agent **tracing & evaluation**. |
+| 🟢 [Comet Opik](https://github.com/comet-ml/opik) | 23.6k | Apache-2.0 | Trace, evaluate & monitor LLM/RAG/agent apps; automated prompt optimization. |
+| 🔵 [OpenObserve](https://github.com/openobserve/openobserve) | 23.3k | AGPL-3.0 (open-core) | Single-binary backend for logs, metrics and traces, with an LLM observability view built on its OpenTelemetry trace ingest; stores data in object storage. |
 | 🟢 [Microsoft PromptFlow](https://github.com/microsoft/promptflow) | 11.3k | MIT | Build, test, deploy & monitor LLM apps end-to-end. |
-| 🟢 [Arize Phoenix](https://github.com/Arize-ai/phoenix) | 12.5k | Elastic v2 | OpenTelemetry-native AI observability & evaluation; runs locally or self-hosted. |
+| 🟢 [Arize Phoenix](https://github.com/Arize-ai/phoenix) | 12.6k | Elastic v2 | OpenTelemetry-native AI observability & evaluation; runs locally or self-hosted. |
 | 🟢 [Helicone](https://github.com/Helicone/helicone) | 6.3k | Apache-2.0 | One-line **proxy** observability - change the base URL, log every request/cost/error. |
 | 🟢 [Coze Loop](https://github.com/coze-dev/coze-loop) | 5.8k | Apache-2.0 | Agent development and ops platform from ByteDance's Coze team: prompt debugging, evaluation sets, trace observation and monitoring. |
 | 🟢 [Latitude](https://github.com/latitude-dev/latitude-llm) | 4.8k | MIT | Open-source LLM monitoring + prompt-engineering platform. |
-| 🟢 [Laminar](https://github.com/lmnr-ai/lmnr) | 3.5k | Apache-2.0 | Open-source observability + evals, purpose-built for AI agents. |
+| 🟢 [Laminar](https://github.com/lmnr-ai/lmnr) | 3.6k | Apache-2.0 | Open-source observability + evals, purpose-built for AI agents. |
 | 🟢 [LangWatch](https://github.com/langwatch/langwatch) | 5.1k | Apache-2.0 | Evals + agent testing + observability platform. |
 | 🟢 [OpenLIT](https://github.com/openlit/openlit) | 3.1k | Apache-2.0 | OTel-native LLM observability with GPU monitoring, guardrails & evals. |
 | 🟢 [Future AGI](https://github.com/future-agi/future-agi) | 2.3k | Apache-2.0 | One platform for OTel-based tracing, evals, guardrails and an OpenAI-compatible gateway (the team behind traceAI). |
-| 🔵 [TraceRoot](https://github.com/traceroot-ai/traceroot) | 1.5k | Apache-2.0 (ee/ dirs excluded) | Agent tracing platform that pairs OpenTelemetry traces and logs with an AI assistant for root-causing failed runs. |
+| 🔵 [TraceRoot](https://github.com/traceroot-ai/traceroot) | 1.6k | Apache-2.0 (ee/ dirs excluded) | Agent tracing platform that pairs OpenTelemetry traces and logs with an AI assistant for root-causing failed runs. |
 | 🟢 [W&B Weave](https://github.com/wandb/weave) | 1.2k | Apache-2.0 | Weights & Biases toolkit for tracing/eval of LLM apps (SaaS backend). |
 | 🟠 [LangSmith](https://github.com/langchain-ai/langsmith-python) | SDK | MIT (SDK) | Tracing/eval platform from LangChain; SDK is OSS, backend commercial. The Python and JS SDKs moved to separate repos in Oct 2026. |
 | 🟠 [Datadog LLM Observability](https://github.com/DataDog/dd-trace-py) | 655 (tracer) | BSD-3 | LLM Observability product on top of Datadog APM. |
@@ -170,13 +170,13 @@ End-to-end tracing + dashboards for LLM/RAG/agent apps.
 | 🟠 [HoneyHive](https://honeyhive.ai) | - | commercial | Evaluation & observability platform (no primary OSS repo). |
 | 🟢 [AgentOps](https://github.com/AgentOps-AI/agentops) | 6.0k | MIT | Agent monitoring with session replays, cost + latency tracking, across agent frameworks. |
 | 🟢 [Pydantic Logfire](https://github.com/pydantic/logfire) | 4.6k | MIT | OpenTelemetry-based observability for LLM and agent apps, from the Pydantic team. |
-| 🔵 [ClawMetry](https://github.com/vivekchand/clawmetry) | 440 | MIT (open-core) | Reads coding-agent session logs from disk rather than proxying calls; sessions, tool calls, tokens and cost for Claude Code, Codex, Cursor, Aider and others. |
+| 🔵 [ClawMetry](https://github.com/vivekchand/clawmetry) | 441 | MIT (open-core) | Reads coding-agent session logs from disk rather than proxying calls; sessions, tool calls, tokens and cost for Claude Code, Codex, Cursor, Aider and others. |
 | 🟠 [telemetry.dev](https://telemetry.dev) | - | commercial | OpenTelemetry-native tracing for LLM/agent apps: per-span tokens, cost, latency and errors; TypeScript SDKs or any OTLP exporter (no primary OSS repo). |
-| 🟢 [AgentSight](https://github.com/eunomia-bpf/agentsight) | 809 | MIT | eBPF-based tracing at the system boundary: captures TLS-decrypted LLM traffic and the process/file activity it triggers, with no changes to the agent's code. |
-| 🟢 [Overmind](https://github.com/overmind-core/overmind) | 803 | AGPL-3.0 (MIT SDK) | OpenTelemetry-native tracing and evals, where the same traces become datasets for fine-tuning and serving small open-weight models. |
+| 🟢 [AgentSight](https://github.com/eunomia-bpf/agentsight) | 821 | MIT | eBPF-based tracing at the system boundary: captures TLS-decrypted LLM traffic and the process/file activity it triggers, with no changes to the agent's code. |
+| 🟢 [Overmind](https://github.com/overmind-core/overmind) | 805 | AGPL-3.0 (MIT SDK) | OpenTelemetry-native tracing and evals, where the same traces become datasets for fine-tuning and serving small open-weight models. |
 | 🟢 [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | 1.3k | Apache-2.0 | Records a coding-agent run below the harness and replays it offline from the recorded bytes with no model called; a run can be forked at any step onto a different model. |
 | 🟠 [The Context Company](https://github.com/The-Context-Company/observatory) | 124 (SDK) | MIT (SDK) | Agent observability and customer analytics: recurring patterns and account-level insights from production conversations and traces; SDK is OSS, platform commercial. |
-| 🟢 [TraceMetis](https://github.com/Tencent/TraceMetis) | 18 | MIT | Reconstructs a means-end goal hierarchy and evidence cards from unmodified coding-agent session logs; local workbench and offline HTML reports. |
+| 🟢 [TraceMetis](https://github.com/Tencent/TraceMetis) | 59 | MIT | Reconstructs a means-end goal hierarchy and evidence cards from unmodified coding-agent session logs; local workbench and offline HTML reports. |
 | 🟠 [Apica AI & LLM Observability](https://www.apica.io/ai-llm-observability/) | - | commercial | OpenTelemetry-native AI agent and LLM observability; token cost attribution, multi-agent trace visualization, and telemetry pipeline governance. |
 | 🟠 [Flowlines](https://flowlines.ai/) | - | commercial | Behavioral observability for production AI agents; analyzes traces for drift, repeated failures, context loss, and claim/tool-result mismatches. |
 | 🟠 [Infere](https://infere.com) | - | commercial | OpenAI-compatible gateway plus LLMOps control plane: capability-based model routing, multi-provider fallback, Git-backed prompt repositories, evaluation with regression gates, and per-request traces (no primary OSS repo). |
@@ -188,34 +188,34 @@ Test and score LLM/agent output. One thing to sort out before you pick a tool: a
 
 | Tool | ⭐ | License | Description |
 |---|---|---|---|
-| 🟢 [promptfoo](https://github.com/promptfoo/promptfoo) | 27.9k | MIT | Test/eval prompts, agents & RAG; red-teaming and CI/CD. |
-| 🟢 [DeepEval](https://github.com/confident-ai/deepeval) | 19.7k | Apache-2.0 | "Pytest for LLMs" - 40+ metrics for LLM output evaluation. |
-| 🟢 [Ragas](https://github.com/vibrantlabsai/ragas) | 16.5k | Apache-2.0 | Evaluation toolkit for LLM/RAG applications. |
+| 🟢 [promptfoo](https://github.com/promptfoo/promptfoo) | 28.1k | MIT | Test/eval prompts, agents & RAG; red-teaming and CI/CD. |
+| 🟢 [DeepEval](https://github.com/confident-ai/deepeval) | 19.9k | Apache-2.0 | "Pytest for LLMs" - 40+ metrics for LLM output evaluation. |
+| 🟢 [Ragas](https://github.com/vibrantlabsai/ragas) | 16.6k | Apache-2.0 | Evaluation toolkit for LLM/RAG applications. |
 | 🟢 [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) | 14.6k | MIT | Few-shot benchmark evaluation of language models (EleutherAI). |
 | 🟢 [MCP Inspector](https://github.com/modelcontextprotocol/inspector) | 11.4k | MIT / Apache-2.0 | Official interactive tester for MCP servers: connect over stdio or HTTP, call tools, read resources and inspect the raw protocol messages. |
 | 🟢 [Evidently](https://github.com/evidentlyai/evidently) | 8.1k | Apache-2.0 | ML + LLM observability/eval with 100+ metrics. |
 | 🟢 [OpenCompass](https://github.com/open-compass/opencompass) | 7.7k | Apache-2.0 | Benchmark evaluation platform that runs open-weight and API models across a large set of public datasets, with rule-based and model-judged scoring. |
-| 🟢 [Harbor](https://github.com/harbor-framework/harbor) | 7.6k | Apache-2.0 | Framework from the Terminal-Bench authors for running agents such as Claude Code, Codex CLI and OpenHands against benchmarks in sandboxed environments, many in parallel. |
+| 🟢 [Harbor](https://github.com/harbor-framework/harbor) | 7.8k | Apache-2.0 | Framework from the Terminal-Bench authors for running agents such as Claude Code, Codex CLI and OpenHands against benchmarks in sandboxed environments, many in parallel. |
 | 🟢 [Giskard](https://github.com/Giskard-AI/giskard-oss) | 6.0k | Apache-2.0 | Open-source eval & testing for LLM agents. |
 | 🔵 [Kiln](https://github.com/Kiln-AI/Kiln) | 5.3k | MIT (libs) / EULA (app) | Desktop app and Python library for evals, synthetic data, dataset management and fine-tuning; the libraries are MIT, the desktop app is free under a EULA. |
-| 🟢 [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | 4.7k | Apache-2.0 | Checks agent skills and plugins (quality gates, security scan, harness compatibility) and measures a skill's effect by comparing agent runs with and without it; ships CI templates (NVIDIA). |
+| 🟢 [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | 4.9k | Apache-2.0 | Checks agent skills and plugins (quality gates, security scan, harness compatibility) and measures a skill's effect by comparing agent runs with and without it; ships CI templates (NVIDIA). |
 | 🟢 [TruLens](https://github.com/truera/trulens) | 3.7k | MIT | Evaluation & tracking for LLM experiments and agents. |
-| 🟢 [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) | 3.4k | MIT | LLM evaluation framework from the UK AI Safety Institute. |
+| 🟢 [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) | 3.5k | MIT | LLM evaluation framework from the UK AI Safety Institute. |
 | 🟢 [DeepTeam](https://github.com/confident-ai/deepteam) | 3.1k | Apache-2.0 | Red-teaming framework for LLMs & agents (by the DeepEval team). |
 | 🟢 [EvalScope](https://github.com/modelscope/evalscope) | 3.8k | Apache-2.0 | Benchmark and custom evaluation for LLM, VLM and embedding models with a built-in stress-test mode for serving endpoints (ModelScope). |
 | 🟢 [lighteval](https://github.com/huggingface/lighteval) | 2.6k | MIT | Hugging Face's evaluation toolkit: runs standard and custom benchmarks across transformers, vLLM and API backends. |
 | 🔵 [MCPJam Inspector](https://github.com/MCPJam/inspector) | 2.4k | Apache-2.0 (evals code excluded) | Tester for MCP servers and ChatGPT apps: inspect tools and the raw JSON-RPC traffic, and score tool use across client configurations and models. |
-| 🟢 [openbench](https://github.com/groq/openbench) | 833 | MIT | Provider-agnostic harness from Groq for running standard LLM benchmarks against any model API. |
+| 🟢 [openbench](https://github.com/groq/openbench) | 835 | MIT | Provider-agnostic harness from Groq for running standard LLM benchmarks against any model API. |
 | 🟢 [OpenEvals](https://github.com/langchain-ai/openevals) | 1.3k | MIT | Ready-made evaluators for LLM apps. |
 | 🟢 [UQLM](https://github.com/cvs-health/uqlm) | 1.2k | Apache-2.0 | Hallucination detection by uncertainty quantification: consistency, token-probability and judge-based scorers that return a confidence per response (CVS Health). |
 | 🟢 [AutoEvals](https://github.com/braintrustdata/autoevals) | 1.1k | MIT | Library of model-graded and heuristic scorers (factuality, JSON validity, embedding similarity) usable without the Braintrust platform. |
-| 🟢 [AgentEvals](https://github.com/langchain-ai/agentevals) | 766 | MIT | Evaluators for agent trajectories: did the agent take the expected tool-call path, with strict or LLM-judged matching. |
+| 🟢 [AgentEvals](https://github.com/langchain-ai/agentevals) | 767 | MIT | Evaluators for agent trajectories: did the agent take the expected tool-call path, with strict or LLM-judged matching. |
 | 🟢 [Scenario](https://github.com/langwatch/scenario) | 1.0k | Apache-2.0 | Simulation-based agent testing: a simulated user drives multi-turn conversations against your agent in pytest/vitest, with judge-scored outcomes. |
 | 🟠 [Braintrust](https://github.com/braintrustdata/braintrust-sdk-python) | SDK | Apache-2.0 | Tracing + prompt-centric evals; SDK OSS, platform commercial. |
 | 🟠 [Azure AI Evaluation (Foundry)](https://github.com/Azure/azure-sdk-for-python/tree/main/sdk/evaluation/azure-ai-evaluation) | SDK | MIT | Microsoft Foundry's evaluation SDK: built-in quality + safety/risk evaluators; runs locally or in Foundry. |
 | 🟢 [HELM](https://github.com/stanford-crfm/helm) | 3.0k | Apache-2.0 | Stanford's Holistic Evaluation of Language Models: broad, multi-metric benchmarking. |
 | 🟢 [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) | 1.4k | Apache-2.0 | Live-web benchmark for browser and computer-use agents: isolated runs, request interception and replayable execution traces. |
-| 🔵 [agent-qa](https://github.com/vostride/agent-qa) | 829 | FSL-1.1-ALv2 | Natural-language web and mobile regression testing with persistent memory and self-healing execution. |
+| 🔵 [agent-qa](https://github.com/vostride/agent-qa) | 833 | FSL-1.1-ALv2 | Natural-language web and mobile regression testing with persistent memory and self-healing execution. |
 | 🟢 [continuous-eval](https://github.com/relari-ai/continuous-eval) | 519 | Apache-2.0 | Data-driven, modular evaluation for LLM/RAG pipelines. |
 | 🟠 [Galileo](https://github.com/rungalileo/galileo-python) | SDK | Apache-2.0 | Eval + observability platform; SDK OSS, platform commercial. |
 | 🟠 [Openlayer](https://github.com/openlayer-ai/openlayer-python) | SDK | Apache-2.0 | Testing, eval & monitoring platform; SDK OSS, platform commercial. |
@@ -228,11 +228,11 @@ Test and score LLM/agent output. One thing to sort out before you pick a tool: a
 | 🟢 [Agenta](https://github.com/Agenta-AI/agenta) | 5.0k | MIT | LLMOps platform: prompt playground, versioning, eval & observability. |
 | 🟢 [Pezzo](https://github.com/pezzolabs/pezzo) | 3.3k | Apache-2.0 | Developer-first prompt design, versioning & observability. |
 | 🟠 [PromptLayer](https://github.com/MagnivOrg/prompt-layer-library) | 791 | Apache-2.0 | Log, track, debug & replay prompts and LLM requests. |
-| 🟢 [DSPy](https://github.com/stanfordnlp/dspy) | 39.3k | MIT | Programs instead of prompts: declare the pipeline, then optimizers tune the prompts and few-shots against your metric. |
-| 🟢 [GEPA](https://github.com/gepa-ai/gepa) | 7.6k | MIT | Reflective prompt optimizer: an LLM reads failed traces and proposes prompt edits; also used as a DSPy optimizer. |
+| 🟢 [DSPy](https://github.com/stanfordnlp/dspy) | 39.4k | MIT | Programs instead of prompts: declare the pipeline, then optimizers tune the prompts and few-shots against your metric. |
+| 🟢 [GEPA](https://github.com/gepa-ai/gepa) | 7.7k | MIT | Reflective prompt optimizer: an LLM reads failed traces and proposes prompt edits; also used as a DSPy optimizer. |
 | 🟢 [ChainForge](https://github.com/ianarawjo/ChainForge) | 3.0k | MIT | Visual environment for comparing prompts and models across many inputs, with evaluators on the outputs. |
 | 🟢 [Prompty](https://github.com/microsoft/prompty) | 1.3k | MIT | Prompt-as-file format with VS Code tooling: a `.prompty` holds model config, template and sample inputs, runnable and traceable from the editor. |
-| 🟢 [Dotprompt](https://github.com/google/dotprompt) | 580 | Apache-2.0 | Google's executable prompt template format (`.prompt` files with frontmatter for model, schema and config), shared across Genkit SDKs. |
+| 🟢 [Dotprompt](https://github.com/google/dotprompt) | 581 | Apache-2.0 | Google's executable prompt template format (`.prompt` files with frontmatter for model, schema and config), shared across Genkit SDKs. |
 
 > Langfuse, Phoenix, Opik and Agenta also version prompts - listed once under their best-fit category. DSPy and GEPA are optimizers rather than registries; they pair with any of the above.
 
@@ -242,27 +242,27 @@ Route to many providers through one endpoint; get logging, cost tracking & cachi
 
 | Tool | ⭐ | License | Description |
 |---|---|---|---|
-| 🟢 [LiteLLM](https://github.com/BerriAI/litellm) | 64.2k | MIT | Python SDK + proxy calling 100+ LLMs with unified cost tracking & logging. |
+| 🟢 [LiteLLM](https://github.com/BerriAI/litellm) | 64.7k | MIT | Python SDK + proxy calling 100+ LLMs with unified cost tracking & logging. |
 | 🟢 [Portkey Gateway](https://github.com/Portkey-AI/gateway) | 13.5k | MIT | Fast AI gateway routing to 1,600+ LLMs with built-in guardrails & observability. |
 | 🟢 [Helicone](https://github.com/Helicone/helicone) | 6.3k | Apache-2.0 | Proxy-first observability (also listed under Tracing). |
 | 🟠 Cloudflare AI Gateway | - | commercial | Managed AI gateway with analytics/logging/caching (no OSS repo). |
 | 🟠 OpenRouter | - | commercial | Unified API/marketplace routing to many LLMs with usage analytics. |
 | 🟠 [Standard Compute](https://standardcompute.com) | - | commercial | Hosted OpenAI-compatible gateway for coding agents and teams: routes each request to the cheapest capable model with provider fallback, opt-in Europe/US region rules (company, team or key), no prompt training or storage, per-developer keys with monthly budgets and an audit log (no OSS repo). |
-| 🟢 [Bifrost](https://github.com/maximhq/bifrost) | 10.1k | Apache-2.0 | Fast AI gateway routing to 1,000+ models with logging, cost tracking & governance. |
-| 🟢 [Kong AI Gateway](https://github.com/Kong/kong) | 44.4k | Apache-2.0 | AI plugins for the Kong API gateway: multi-provider proxying, token-based rate limiting, prompt guards and request/response logging. |
+| 🟢 [Bifrost](https://github.com/maximhq/bifrost) | 10.3k | Apache-2.0 | Fast AI gateway routing to 1,000+ models with logging, cost tracking & governance. |
+| 🟢 [Kong AI Gateway](https://github.com/Kong/kong) | 44.5k | Apache-2.0 | AI plugins for the Kong API gateway: multi-provider proxying, token-based rate limiting, prompt guards and request/response logging. |
 | 🟢 [Higress](https://github.com/higress-group/higress) | 9.9k | Apache-2.0 | Envoy-based AI-native API gateway from Alibaba: provider routing, token rate limits, caching and OTel tracing for LLM traffic. |
 | 🟢 [Manifest LLM Gateway](https://github.com/mnfst/llm-gateway) | 7.7k | MIT | OpenAI-compatible gateway that routes each request across API keys, subscriptions and local models, with full request logs, per-call cost, spend limits and fallback. |
 | 🟢 [Plano](https://github.com/katanemo/plano) | 7.1k | Apache-2.0 | Out-of-process proxy for agent apps (formerly Arch Gateway): model routing, agent orchestration, filter chains for moderation, and OTel traces and metrics without code changes. |
-| 🟢 [agentgateway](https://github.com/agentgateway/agentgateway) | 6.5k | Apache-2.0 | Rust proxy for agent traffic that understands MCP and A2A as well as LLM APIs; adds auth, rate limits and OTel metrics/traces per tool call. |
+| 🟢 [agentgateway](https://github.com/agentgateway/agentgateway) | 6.7k | Apache-2.0 | Rust proxy for agent traffic that understands MCP and A2A as well as LLM APIs; adds auth, rate limits and OTel metrics/traces per tool call. |
 | 🟢 [Agent Router (Envoy AI Gateway)](https://github.com/theagentrouter/agent-router) | 2.5k | Apache-2.0 | Envoy Gateway extension for unified access to LLM providers with token-aware rate limiting and usage metrics. |
-| 🟢 [otari](https://github.com/mozilla-ai/otari) | 986 | Apache-2.0 | Self-hosted gateway from Mozilla.ai: one OpenAI- and Anthropic-compatible endpoint for 40+ providers, with virtual keys, budgets checked before dispatch and usage tracking. |
+| 🟢 [otari](https://github.com/mozilla-ai/otari) | 1.1k | Apache-2.0 | Self-hosted gateway from Mozilla.ai: one OpenAI- and Anthropic-compatible endpoint for 40+ providers, with virtual keys, budgets checked before dispatch and usage tracking. |
 | 🟢 [Apache APISIX](https://github.com/apache/apisix) | 17.4k | Apache-2.0 | API gateway with AI proxy plugins for LLM routing, rate limiting and token metrics. |
-| 🟢 [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) | 6.6k | Apache-2.0 | Routing layer that picks a model per request based on its content. |
+| 🟢 [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) | 6.7k | Apache-2.0 | Routing layer that picks a model per request based on its content. |
 | 🟢 [kgateway](https://github.com/kgateway-dev/kgateway) | 5.8k | Apache-2.0 | Envoy-based API gateway with AI gateway features for LLM traffic. |
-| 🟢 [IBM ContextForge](https://github.com/IBM/mcp-context-forge) | 4.9k | Apache-2.0 | Gateway, registry and proxy in front of MCP, A2A and REST tools, with auth and observability. |
+| 🟢 [IBM ContextForge](https://github.com/IBM/mcp-context-forge) | 5.0k | Apache-2.0 | Gateway, registry and proxy in front of MCP, A2A and REST tools, with auth and observability. |
 | 🟢 [Docker MCP Gateway](https://github.com/docker/mcp-gateway) | 1.7k | MIT | Docker CLI plugin that runs MCP servers in containers behind a single gateway. |
 | 🟢 [MCP Gateway & Registry](https://github.com/agentic-community/mcp-gateway-registry) | 1.1k | Apache-2.0 | Central gateway and registry for MCP servers, with access control and usage logging. |
-| 🟢 [Microsoft MCP Gateway](https://github.com/microsoft/mcp-gateway) | 928 | MIT | Reverse proxy and management layer for MCP servers on Kubernetes. |
+| 🟢 [Microsoft MCP Gateway](https://github.com/microsoft/mcp-gateway) | 935 | MIT | Reverse proxy and management layer for MCP servers on Kubernetes. |
 
 ## Instrumentation & Standards (OpenTelemetry GenAI)
 
@@ -273,28 +273,28 @@ Two things changed in 2025-26 that older tutorials miss: the GenAI conventions m
 | Tool | ⭐ | License | Description |
 |---|---|---|---|
 | 🟢 [OpenLLMetry](https://github.com/traceloop/openllmetry) | 7.6k | Apache-2.0 | OTel-based open-source observability for GenAI/LLM apps (Traceloop). |
-| 🟢 [OpenInference](https://github.com/Arize-ai/openinference) | 1.3k | Apache-2.0 | OpenTelemetry instrumentation for AI observability (Arize). |
+| 🟢 [OpenInference](https://github.com/Arize-ai/openinference) | 1.4k | Apache-2.0 | OpenTelemetry instrumentation for AI observability (Arize). |
 | 🟢 [OTel Python Contrib](https://github.com/open-telemetry/opentelemetry-python-contrib) | 1.1k | Apache-2.0 | OTel instrumentation modules, including GenAI. |
-| 🟢 [OTel GenAI Semantic Conventions](https://github.com/open-telemetry/semantic-conventions-genai) | 574 | Apache-2.0 | The **GenAI semantic conventions** spec (`gen_ai.*` spans, metrics, events, agent and MCP conventions), now in its own repo with a Python reference implementation. |
+| 🟢 [OTel GenAI Semantic Conventions](https://github.com/open-telemetry/semantic-conventions-genai) | 594 | Apache-2.0 | The **GenAI semantic conventions** spec (`gen_ai.*` spans, metrics, events, agent and MCP conventions), now in its own repo with a Python reference implementation. |
 | 🟢 [OpenLLMetry-JS](https://github.com/traceloop/openllmetry-js) | 414 | Apache-2.0 | The TypeScript sibling of OpenLLMetry: OTel instrumentations for the OpenAI, Anthropic, Bedrock, LangChain and LlamaIndex Node SDKs. |
-| 🟢 [LoongSuite Pilot](https://github.com/alibaba/loongsuite-pilot) | 271 | Apache-2.0 | Local collector from Alibaba that hooks into coding agents (Claude Code, Codex, Cursor and others) and normalizes sessions, tool calls and token use into one GenAI event schema, exported as files, HTTP or traces. |
-| 🟢 [traceAI](https://github.com/future-agi/traceAI) | 269 | Apache-2.0 | OpenTelemetry instrumentations for LLM SDKs and agent frameworks across Python and TypeScript, exportable to any OTel backend (Future AGI). |
-| 🟢 [hermes-otel](https://github.com/briancaffey/hermes-otel) | 91 | Apache-2.0 | OTel plugin for Hermes Agent that emits both `gen_ai.*` and OpenInference attributes, so traces land in most open or closed backends. |
+| 🟢 [LoongSuite Pilot](https://github.com/alibaba/loongsuite-pilot) | 277 | Apache-2.0 | Local collector from Alibaba that hooks into coding agents (Claude Code, Codex, Cursor and others) and normalizes sessions, tool calls and token use into one GenAI event schema, exported as files, HTTP or traces. |
+| 🟢 [traceAI](https://github.com/future-agi/traceAI) | 270 | Apache-2.0 | OpenTelemetry instrumentations for LLM SDKs and agent frameworks across Python and TypeScript, exportable to any OTel backend (Future AGI). |
+| 🟢 [hermes-otel](https://github.com/briancaffey/hermes-otel) | 92 | Apache-2.0 | OTel plugin for Hermes Agent that emits both `gen_ai.*` and OpenInference attributes, so traces land in most open or closed backends. |
 
 ## Guardrails & Safety Monitoring
 
 | Tool | ⭐ | License | Description |
 |---|---|---|---|
 | 🟢 [Guardrails AI](https://github.com/guardrails-ai/guardrails) | 7.7k | Apache-2.0 | Add input/output guardrails and structured validation to LLMs. |
-| 🟢 [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | 7.6k | Apache-2.0 | Programmable guardrails for LLM conversational systems (NVIDIA). |
+| 🟢 [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | 7.7k | Apache-2.0 | Programmable guardrails for LLM conversational systems (NVIDIA). |
 | 🟢 [Superagent](https://github.com/superagent-ai/superagent) | 6.9k | MIT | Agent safety SDK: runtime checks for prompt injection and unsafe tool calls, PII and secret redaction, repository threat scans and red-team scenarios. |
-| 🟢 [Presidio](https://github.com/data-privacy-stack/presidio) | 12.1k | MIT | PII detection, redaction & anonymization; the standard for scrubbing prompts and traces. |
+| 🟢 [Presidio](https://github.com/data-privacy-stack/presidio) | 12.2k | MIT | PII detection, redaction & anonymization; the standard for scrubbing prompts and traces. |
 | 🟢 [garak](https://github.com/NVIDIA/garak) | 10.3k | Apache-2.0 | LLM vulnerability scanner: probes for prompt injection, jailbreaks & data leakage (NVIDIA). |
-| 🟢 [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | 7.8k | Apache-2.0 | Tencent's red-teaming platform: scans agents, skills, MCP servers and AI infrastructure for known vulnerabilities and runs jailbreak evaluations against models. |
+| 🟢 [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | 7.9k | Apache-2.0 | Tencent's red-teaming platform: scans agents, skills, MCP servers and AI infrastructure for known vulnerabilities and runs jailbreak evaluations against models. |
 | 🔵 [Failproof](https://github.com/FailproofAI/failproofai) | 10.5k | MIT (open-core) | Learns failure modes from agent traces and turns them into enforceable policies. |
-| 🟢 [PyRIT](https://github.com/microsoft/PyRIT) | 5.2k | MIT | Microsoft's risk-identification toolkit: automated multi-turn red-teaming of GenAI systems with pluggable attack strategies and scorers. |
+| 🟢 [PyRIT](https://github.com/microsoft/PyRIT) | 5.3k | MIT | Microsoft's risk-identification toolkit: automated multi-turn red-teaming of GenAI systems with pluggable attack strategies and scorers. |
 | 🟢 [Snyk Agent Scan](https://github.com/snyk/agent-scan) | 3.3k | Apache-2.0 | Security scanner for AI agents, MCP servers and agent skills (formerly Invariant Labs mcp-scan). |
-| 🟢 [SkillSpector](https://github.com/NVIDIA/SkillSpector) | 28.3k | Apache-2.0 | Scanner for agent skills (Claude Code, Codex, MCP) that flags prompt injection, data exfiltration and supply-chain risks before a skill is installed (NVIDIA). |
+| 🟢 [SkillSpector](https://github.com/NVIDIA/SkillSpector) | 29.1k | Apache-2.0 | Scanner for agent skills (Claude Code, Codex, MCP) that flags prompt injection, data exfiltration and supply-chain risks before a skill is installed (NVIDIA). |
 | 🟢 [Purple Llama](https://github.com/meta-llama/PurpleLlama) | 4.5k | mixed (Llama / MIT) | Meta's LLM security toolset: Llama Guard input/output classifiers, Prompt Guard for injection, and the CyberSecEval benchmarks. |
 | 🟢 [ADR](https://github.com/uber/ADR) | 2.2k | Apache-2.0 | Uber's detection and response system for employee-facing coding agents: inventories AI tools on endpoints, records agent intent and tool use, flags risky sessions; includes ADR-Bench (MLSys 2026). |
 | 🟠 [Necio](https://necio.app) | - | commercial | Scheduled black-box testing of deployed LLM apps and agents: sends prompt-injection, data-leakage and OWASP LLM Top 10 test conversations to a web chat, bot or API endpoint, grades each answer and flags behavioral drift against a stored baseline; no SDK, findings export to a SIEM (no OSS repo). |
@@ -305,10 +305,10 @@ Not observability tools themselves. These sit inside the agent loop and change w
 
 | Tool | ⭐ | License | Description |
 |---|---|---|---|
-| 🟢 [claude-mem](https://github.com/thedotmack/claude-mem) | 120.8k | Apache-2.0 | Persistent memory for coding agents: records session activity, compresses it with a model and injects it into later sessions. Worth tracing because the injected context changes cost and behavior. |
-| 🟢 [agent-browser](https://github.com/vercel-labs/agent-browser) | 54.8k | Apache-2.0 | Browser automation CLI for agents (Vercel Labs); each navigation, click and snapshot is a tool call to trace. |
-| 🟢 [agent-desktop](https://github.com/vercel-labs/agent-desktop) | 27.5k | Apache-2.0 | Computer-use CLI for agents (Vercel Labs), the desktop counterpart to agent-browser. |
-| 🟢 [billion-context](https://github.com/ranxianglei/billion-context) | 8.8k | MIT | Context-compression plugin for very long sessions. It claims about 5x fewer tokens, but no benchmark has been published, so measure it against your own traces. |
+| 🟢 [claude-mem](https://github.com/thedotmack/claude-mem) | 122.1k | Apache-2.0 | Persistent memory for coding agents: records session activity, compresses it with a model and injects it into later sessions. Worth tracing because the injected context changes cost and behavior. |
+| 🟢 [agent-browser](https://github.com/vercel-labs/agent-browser) | 55.8k | Apache-2.0 | Browser automation CLI for agents (Vercel Labs); each navigation, click and snapshot is a tool call to trace. |
+| 🟢 [agent-desktop](https://github.com/vercel-labs/agent-desktop) | 28.4k | Apache-2.0 | Computer-use CLI for agents (Vercel Labs), the desktop counterpart to agent-browser. |
+| 🟢 [billion-context](https://github.com/ranxianglei/billion-context) | 9.2k | MIT | Context-compression plugin for very long sessions. It claims about 5x fewer tokens, but no benchmark has been published, so measure it against your own traces. |
 
 Related collections: [google/skills](https://github.com/google/skills) and [scenario-labs/skills](https://github.com/scenario-labs/skills) are agent-skill packs for other domains, useful as a reference for how skill collections are laid out.
 
