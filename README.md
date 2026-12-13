@@ -181,6 +181,7 @@ End-to-end tracing + dashboards for LLM/RAG/agent apps.
 | 🟠 [Flowlines](https://flowlines.ai/) | - | commercial | Behavioral observability for production AI agents; analyzes traces for drift, repeated failures, context loss, and claim/tool-result mismatches. |
 | 🟠 [Infere](https://infere.com) | - | commercial | OpenAI-compatible gateway plus LLMOps control plane: capability-based model routing, multi-provider fallback, Git-backed prompt repositories, evaluation with regression gates, and per-request traces (no primary OSS repo). |
 | 🟠 [Rius](https://docs.glassflow.ai/rius) | - | commercial | Hosted OpenTelemetry-native agent tracing from GlassFlow: LLM calls, tool calls and agent steps with cost per call rolled up per trace, agent and end user; alerts on recurring errors, swallowed errors and tool loops; Claude Code, Codex and Cursor session tracing. Python/TypeScript SDKs or plain OTLP (OpenLLMetry and OpenInference spans are normalized). |
+| 🟠 [ctxflow.sh](https://ctxflow.sh) | - | Apache-2.0 (SDK) | Context observability for AI agents and RAG pipelines: records the document, version and chunk behind each retrieval and flags stale or deleted sources; OTLP/HTTP ingest, Python, Node.js and PHP SDKs; SDK is OSS, platform commercial. |
 
 ## Evaluation Frameworks
 
