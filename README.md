@@ -168,6 +168,7 @@ End-to-end tracing + dashboards for LLM/RAG/agent apps.
 | 🟠 [Azure Monitor / App Insights](https://learn.microsoft.com/azure/azure-monitor/app/opentelemetry-enable) | SDK | MIT (SDK) | OpenTelemetry-native APM with GenAI + agent-trace visualization; the observability backend under Azure AI Foundry. |
 | 🟠 [Lunary](https://lunary.ai) | - | commercial | Analytics, monitoring & evals for GenAI apps; the Python SDK repo was archived in 2025, the hosted product continues. |
 | 🟠 [HoneyHive](https://honeyhive.ai) | - | commercial | Evaluation & observability platform (no primary OSS repo). |
+| 🟠 [LLMtrack](https://github.com/llmtrack/llmtrack-sdks) | SDK | MIT (SDK) | Cost monitoring for LLM apps: per-request cost by feature, model and customer, computed from token counts. No proxy, prompts not stored. Node and Python SDKs are OSS, backend commercial. |
 | 🟢 [AgentOps](https://github.com/AgentOps-AI/agentops) | 6.0k | MIT | Agent monitoring with session replays, cost + latency tracking, across agent frameworks. |
 | 🟢 [Pydantic Logfire](https://github.com/pydantic/logfire) | 4.6k | MIT | OpenTelemetry-based observability for LLM and agent apps, from the Pydantic team. |
 | 🔵 [ClawMetry](https://github.com/vivekchand/clawmetry) | 440 | MIT (open-core) | Reads coding-agent session logs from disk rather than proxying calls; sessions, tool calls, tokens and cost for Claude Code, Codex, Cursor, Aider and others. |
