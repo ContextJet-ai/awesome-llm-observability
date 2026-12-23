@@ -300,6 +300,7 @@ Two things changed in 2025-26 that older tutorials miss: the GenAI conventions m
 | 🟢 [ADR](https://github.com/uber/ADR) | 2.2k | Apache-2.0 | Uber's detection and response system for employee-facing coding agents: inventories AI tools on endpoints, records agent intent and tool use, flags risky sessions; includes ADR-Bench (MLSys 2026). |
 | 🟠 [Necio](https://necio.app) | - | commercial | Scheduled black-box testing of deployed LLM apps and agents: sends prompt-injection, data-leakage and OWASP LLM Top 10 test conversations to a web chat, bot or API endpoint, grades each answer and flags behavioral drift against a stored baseline; no SDK, findings export to a SIEM (no OSS repo). |
 | 🟠 [ValGuard](https://valguard.ai/docs/getting-started) | - | commercial | Hosted validation layer that checks LLM and agent responses and tool calls against deterministic rules (JSON schemas, tool-call allowlists, PII checks, token and cost budgets) before downstream code uses them; shadow mode and a free tier. |
+| 🟠 [Latent](https://runlatent.ai/docs/) | - | commercial | Scores every LLM answer for hallucination risk from the model's internal activations at runtime, with a review queue and actions on flagged answers (hold, reroute, send to a judge); Python SDK for API models and a vLLM plugin for self-hosted ones. |
 
 ## Agent Harness & Context
 
