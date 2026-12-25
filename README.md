@@ -263,6 +263,7 @@ Route to many providers through one endpoint; get logging, cost tracking & cachi
 | 🟢 [kgateway](https://github.com/kgateway-dev/kgateway) | 5.8k | Apache-2.0 | Envoy-based API gateway with AI gateway features for LLM traffic. |
 | 🟢 [IBM ContextForge](https://github.com/IBM/mcp-context-forge) | 5.1k | Apache-2.0 | Gateway, registry and proxy in front of MCP, A2A and REST tools, with auth and observability. |
 | 🟢 [Docker MCP Gateway](https://github.com/docker/mcp-gateway) | 1.7k | MIT | Docker CLI plugin that runs MCP servers in containers behind a single gateway. |
+| 🔵 [TrustedRouter](https://github.com/Lore-Hex/quill-router) | 867 | Apache-2.0 | Hosted OpenAI-compatible LLM router with provider fallback, per-key spend limits and a usage and cost record for each request; prompts pass through gateways that run in attested confidential-computing enclaves. |
 | 🟢 [MCP Gateway & Registry](https://github.com/agentic-community/mcp-gateway-registry) | 1.1k | Apache-2.0 | Central gateway and registry for MCP servers, with access control and usage logging. |
 | 🟢 [Microsoft MCP Gateway](https://github.com/microsoft/mcp-gateway) | 946 | MIT | Reverse proxy and management layer for MCP servers on Kubernetes. |
 
