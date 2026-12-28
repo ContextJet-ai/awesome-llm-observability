@@ -274,6 +274,7 @@ Route to many providers through one endpoint; get logging, cost tracking & cachi
 |---|---|---|---|
 | 🟢 [LiteLLM](https://github.com/BerriAI/litellm) | 65.5k | MIT | Python SDK + proxy calling 100+ LLMs with unified cost tracking & logging. |
 | 🟠 [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | - | commercial | Managed AI gateway with analytics/logging/caching (no OSS repo). |
+| 🟠 [MartLLM](https://martllm.com/docs/pricing#spend-controls) | - | commercial | Hosted OpenAI-compatible gateway for chat, image, video, music and speech models from one key: each reply carries its cost (`usage.cost_usd`), and an activity log lists every request by key, model and result, with CSV export and per-key spend caps (no OSS repo). |
 | 🟠 [OpenRouter](https://openrouter.ai/docs/quickstart) | - | commercial | Unified API/marketplace routing to many LLMs with usage analytics. |
 | 🟠 [Routara](https://routara.ai/docs/provider-failover) | - | commercial | Hosted LLM gateway with same-model provider failover, tool argument checks and request-level settlement records. |
 | 🟠 [Standard Compute](https://standardcompute.com) | - | commercial | Hosted OpenAI-compatible gateway for coding agents and teams: routes each request to the cheapest capable model with provider fallback, opt-in Europe/US region rules (company, team or key), no prompt training or storage, per-developer keys with monthly budgets and an audit log (no OSS repo). |
