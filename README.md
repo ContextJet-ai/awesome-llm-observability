@@ -183,6 +183,7 @@ End-to-end tracing + dashboards for LLM/RAG/agent apps.
 | 🟠 [Rius](https://docs.glassflow.ai/rius) | - | commercial | Hosted OpenTelemetry-native agent tracing from GlassFlow: LLM calls, tool calls and agent steps with cost per call rolled up per trace, agent and end user; alerts on recurring errors, swallowed errors and tool loops; Claude Code, Codex and Cursor session tracing. Python/TypeScript SDKs or plain OTLP (OpenLLMetry and OpenInference spans are normalized). |
 | 🟠 [Agnost AI](https://docs.agnost.ai) | - | commercial (MIT SDKs) | Production agent monitoring: an LLM judges each finished conversation against rules written in plain English, classifies user intent and sentiment, alerts on Slack or email, and can open a pull request for a recurring failure; ingests OpenTelemetry. |
 | 🟠 [Noveum](https://github.com/Noveum/noveum-trace) | 15 (SDK) | Apache-2.0 (SDK) | Tracing and evaluation for production voice and chat agents; the Python SDK (LangChain, LangGraph, CrewAI, LiveKit and Pipecat integrations) is OSS, platform commercial. |
+| 🟠 [Caprock Teams](https://caprock.dev/teams/install/) | - | commercial | Traces what each developer's coding agents did and what each pull request cost, across Claude Code, Codex and OpenCode sessions on every developer's machine; runs on a server the company operates. |
 | 🟠 [Zespan](https://docs.zespan.com) | - | commercial (Apache-2.0 SDKs) | Shows when an AI agent gets it wrong even though nothing crashed (a wrong answer, a promise it did not keep, a tool that quietly failed), with the step, the likely cause and what to change. Covers chat, voice and tool-using agents through TypeScript and Python SDKs or OpenTelemetry. |
 
 ## Evaluation Frameworks
@@ -250,6 +251,7 @@ Route to many providers through one endpoint; get logging, cost tracking & cachi
 | 🟢 [Helicone](https://github.com/Helicone/helicone) | 6.3k | Apache-2.0 | Proxy-first observability (also listed under Tracing). |
 | 🟠 Cloudflare AI Gateway | - | commercial | Managed AI gateway with analytics/logging/caching (no OSS repo). |
 | 🟠 OpenRouter | - | commercial | Unified API/marketplace routing to many LLMs with usage analytics. |
+| 🟠 [Routara](https://routara.ai/docs/provider-failover) | - | commercial | Hosted LLM gateway with same-model provider failover, tool argument checks and request-level settlement records. |
 | 🟠 [Standard Compute](https://standardcompute.com) | - | commercial | Hosted OpenAI-compatible gateway for coding agents and teams: routes each request to the cheapest capable model with provider fallback, opt-in Europe/US region rules (company, team or key), no prompt training or storage, per-developer keys with monthly budgets and an audit log (no OSS repo). |
 | 🟢 [Bifrost](https://github.com/maximhq/bifrost) | 10.6k | Apache-2.0 | Fast AI gateway routing to 1,000+ models with logging, cost tracking & governance. |
 | 🟢 [Kong AI Gateway](https://github.com/Kong/kong) | 44.5k | Apache-2.0 | AI plugins for the Kong API gateway: multi-provider proxying, token-based rate limiting, prompt guards and request/response logging. |
@@ -264,6 +266,7 @@ Route to many providers through one endpoint; get logging, cost tracking & cachi
 | 🟢 [kgateway](https://github.com/kgateway-dev/kgateway) | 5.8k | Apache-2.0 | Envoy-based API gateway with AI gateway features for LLM traffic. |
 | 🟢 [IBM ContextForge](https://github.com/IBM/mcp-context-forge) | 5.1k | Apache-2.0 | Gateway, registry and proxy in front of MCP, A2A and REST tools, with auth and observability. |
 | 🟢 [Docker MCP Gateway](https://github.com/docker/mcp-gateway) | 1.7k | MIT | Docker CLI plugin that runs MCP servers in containers behind a single gateway. |
+| 🔵 [TrustedRouter](https://github.com/Lore-Hex/quill-router) | 867 | Apache-2.0 | Hosted OpenAI-compatible LLM router with provider fallback, per-key spend limits and a usage and cost record for each request; prompts pass through gateways that run in attested confidential-computing enclaves. |
 | 🟢 [MCP Gateway & Registry](https://github.com/agentic-community/mcp-gateway-registry) | 1.1k | Apache-2.0 | Central gateway and registry for MCP servers, with access control and usage logging. |
 | 🟢 [Microsoft MCP Gateway](https://github.com/microsoft/mcp-gateway) | 946 | MIT | Reverse proxy and management layer for MCP servers on Kubernetes. |
 
@@ -314,6 +317,7 @@ Not observability tools themselves. These sit inside the agent loop and change w
 | 🟢 [agent-browser](https://github.com/vercel-labs/agent-browser) | 56.6k | Apache-2.0 | Browser automation CLI for agents (Vercel Labs); each navigation, click and snapshot is a tool call to trace. |
 | 🟢 [agent-desktop](https://github.com/vercel-labs/agent-desktop) | 29.4k | Apache-2.0 | Computer-use CLI for agents (Vercel Labs), the desktop counterpart to agent-browser. |
 | 🟢 [billion-context](https://github.com/ranxianglei/billion-context) | 9.6k | MIT | Context-compression plugin for very long sessions. It claims about 5x fewer tokens, but no benchmark has been published, so measure it against your own traces. |
+| 🟢 [ClickHouse Loom](https://github.com/ClickHouse/loom) | 395 | Apache-2.0 | Self-hosted shared memory, document search and code index for agents (MCP), stored in ClickHouse. Each memory write leaves an audit row, and a run records the memories the agent recalled and wrote, so what an agent was given is queryable with SQL next to its traces. |
 
 Related collections: [google/skills](https://github.com/google/skills) and [scenario-labs/skills](https://github.com/scenario-labs/skills) are agent-skill packs for other domains, useful as a reference for how skill collections are laid out.
 
