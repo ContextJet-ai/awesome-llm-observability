@@ -1,0 +1,36 @@
+name: submission-check
+# Runs with a read-only token on `pull_request`, never `pull_request_target`, because
+# submissions come from forks. The script comes from the base branch, so a pull request
+# can't edit the check that judges it. The result is in the job summary.
+on:
+  pull_request:
+    paths: ["README.md"]
+permissions:
+  contents: read
+jobs:
+  submission:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: head
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check new rows
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -f base/tools/check_submission.py ]; then
+            echo "The base branch has no checker yet."; exit 0
+          fi
+          status=0
+          python base/tools/check_submission.py --base base/README.md --head head/README.md > report.md || status=$?
+          tee -a "$GITHUB_STEP_SUMMARY" < report.md
+          exit $status
