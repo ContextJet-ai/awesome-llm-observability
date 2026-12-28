@@ -184,6 +184,7 @@ End-to-end tracing + dashboards for LLM/RAG/agent apps.
 | 🟠 [Agnost AI](https://docs.agnost.ai) | - | commercial (MIT SDKs) | Production agent monitoring: an LLM judges each finished conversation against rules written in plain English, classifies user intent and sentiment, alerts on Slack or email, and can open a pull request for a recurring failure; ingests OpenTelemetry. |
 | 🟠 [Noveum](https://github.com/Noveum/noveum-trace) | 15 (SDK) | Apache-2.0 (SDK) | Tracing and evaluation for production voice and chat agents; the Python SDK (LangChain, LangGraph, CrewAI, LiveKit and Pipecat integrations) is OSS, platform commercial. |
 | 🟠 [Caprock Teams](https://caprock.dev/teams/install/) | - | commercial | Traces what each developer's coding agents did and what each pull request cost, across Claude Code, Codex and OpenCode sessions on every developer's machine; runs on a server the company operates. |
+| 🟠 [Zespan](https://docs.zespan.com) | - | commercial (Apache-2.0 SDKs) | Shows when an AI agent gets it wrong even though nothing crashed (a wrong answer, a promise it did not keep, a tool that quietly failed), with the step, the likely cause and what to change. Covers chat, voice and tool-using agents through TypeScript and Python SDKs or OpenTelemetry. |
 
 ## Evaluation Frameworks
 
