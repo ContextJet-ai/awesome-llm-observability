@@ -183,6 +183,7 @@ End-to-end tracing + dashboards for LLM/RAG/agent apps.
 | 🟠 [Rius](https://docs.glassflow.ai/rius) | - | commercial | Hosted OpenTelemetry-native agent tracing from GlassFlow: LLM calls, tool calls and agent steps with cost per call rolled up per trace, agent and end user; alerts on recurring errors, swallowed errors and tool loops; Claude Code, Codex and Cursor session tracing. Python/TypeScript SDKs or plain OTLP (OpenLLMetry and OpenInference spans are normalized). |
 | 🟠 [Agnost AI](https://docs.agnost.ai) | - | commercial (MIT SDKs) | Production agent monitoring: an LLM judges each finished conversation against rules written in plain English, classifies user intent and sentiment, alerts on Slack or email, and can open a pull request for a recurring failure; ingests OpenTelemetry. |
 | 🟠 [Noveum](https://github.com/Noveum/noveum-trace) | 15 (SDK) | Apache-2.0 (SDK) | Tracing and evaluation for production voice and chat agents; the Python SDK (LangChain, LangGraph, CrewAI, LiveKit and Pipecat integrations) is OSS, platform commercial. |
+| 🟠 [Caprock Teams](https://caprock.dev/teams/install/) | - | commercial | Traces what each developer's coding agents did and what each pull request cost, across Claude Code, Codex and OpenCode sessions on every developer's machine; runs on a server the company operates. |
 
 ## Evaluation Frameworks
 
