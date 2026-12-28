@@ -19,3 +19,11 @@ with trace_llm("openai", "gpt-6.1-sol", messages, redact=mask_common_pii) as spa
 ```
 
 Run the demo: `python tools/genai_trace.py`
+
+## `check_submission.py`
+
+Checks the tool rows a pull request adds against [CONTRIBUTING.md](../CONTRIBUTING.md): format, duplicates, and whether the repo is archived, dormant, too new or a possible copycat. Runs on pull requests that change the README.
+
+```bash
+python tools/check_submission.py --base old-README.md --head README.md
+```

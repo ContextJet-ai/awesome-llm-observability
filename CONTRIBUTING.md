@@ -10,6 +10,8 @@ before an entry earns a row:
 - **Open source / open-core** - at least **250 GitHub stars**, and a commit in the last 6 months.
   Below that, or dormant, it's too early for a curated list. Projects from a recognized lab or
   organization are judged on the work rather than the star count.
+- **At least 8 weeks old** - the repo has to have been public for 8 weeks. Copies of well-known
+  tools can collect hundreds of stars in days.
 - **Commercial (no public repo)** - the product has to be publicly verifiable: real documentation
   plus either self-serve signup or a published pricing page. Demo-request-only pages aren't
   something a reader can evaluate, so they don't get a row yet.
@@ -34,6 +36,9 @@ Open a pull request that adds one entry to the most appropriate section, as a ta
 - **Description**: factual and neutral - no marketing language, no superlatives.
 - **Placement**: pick the single best-fit category; don't list the same tool in multiple sections (cross-reference in prose instead).
 - **Ordering**: within a section, keep roughly descending by GitHub stars.
+- **Automatic check**: a job tests each new row against these rules and writes the result in its
+  summary. FAIL means a rule is broken; REVIEW means a maintainer will look. Run it yourself with
+  `python tools/check_submission.py --base <old README.md> --head README.md`.
 - Verify the link works and the tool is real and maintained. A wrong entry or dead link discredits the whole list.
 
 ## Guidelines
