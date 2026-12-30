@@ -235,6 +235,7 @@ Test and score LLM/agent output. One thing to sort out before you pick a tool: a
 | 🟢 [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) | 1.5k | Apache-2.0 | Live-web benchmark for browser and computer-use agents: isolated runs, request interception and replayable execution traces. |
 | 🔵 [agent-qa](https://github.com/vostride/agent-qa) | 848 | FSL-1.1-ALv2 | Natural-language web and mobile regression testing with persistent memory and self-healing execution. |
 | 🟢 [continuous-eval](https://github.com/relari-ai/continuous-eval) | 521 | Apache-2.0 | Data-driven, modular evaluation for LLM/RAG pipelines. |
+| 🟢 [Evalkeeper](https://github.com/seanhudson/evalkeeper) | 2 | MIT | TypeScript eval harness that compares models on a person-confirmed answer key by accuracy, must-pass misses, speed and cost, with a scheduled drift check. |
 | 🟠 [Galileo](https://github.com/rungalileo/galileo-python) | SDK | Apache-2.0 | Eval + observability platform; SDK OSS, platform commercial. |
 | 🟠 [Openlayer](https://github.com/openlayer-ai/openlayer-python) | SDK | Apache-2.0 | Testing, eval & monitoring platform; SDK OSS, platform commercial. |
 | 🟠 [TestMu AI Agent Testing](https://www.testmuai.com/agent-testing/) | - | commercial | Tests chat, voice and phone agents with simulated conversations and real phone calls; validates tool calls from Vapi, Retell, ElevenLabs and Agentforce. |
