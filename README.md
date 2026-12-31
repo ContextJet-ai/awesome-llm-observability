@@ -202,6 +202,7 @@ What a coding agent did on your machine and what it cost. Most of these read the
 | 🟢 [AI Observer](https://github.com/tobilg/ai-observer) | 314 | MIT | Single-binary OpenTelemetry backend and dashboard for the telemetry that Claude Code, Codex, Gemini CLI, Copilot and OpenCode send: tokens, cost, latency and errors. |
 | 🟢 [LoongSuite Pilot](https://github.com/alibaba/loongsuite-pilot) | 298 | Apache-2.0 | Local collector from Alibaba that hooks into coding agents (Claude Code, Codex, Cursor and others) and normalizes sessions, tool calls and token use into one GenAI event schema, exported as files, HTTP or traces. |
 | 🟠 [Caprock Teams](https://caprock.dev/teams/install/) | - | commercial | Traces what each developer's coding agents did and what each pull request cost, across Claude Code, Codex and OpenCode sessions on every developer's machine; runs on a server the company operates. |
+| 🟠 [Lidnight](https://lidnight.app) | - | commercial | macOS menu-bar monitor for Claude Code, Codex, and Antigravity that tracks remaining 5-hour and weekly rate limits, reset timers, and active session usage locally. |
 
 ## Evaluation Frameworks
 
