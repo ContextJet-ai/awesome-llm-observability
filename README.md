@@ -286,6 +286,7 @@ Route to many providers through one endpoint; get logging, cost tracking & cachi
 | 🟢 [Plano](https://github.com/katanemo/plano) | 7.2k | Apache-2.0 | Out-of-process proxy for agent apps (formerly Arch Gateway): model routing, agent orchestration, filter chains for moderation, and OTel traces and metrics without code changes. |
 | 🟢 [agentgateway](https://github.com/agentgateway/agentgateway) | 7.1k | Apache-2.0 | Rust proxy for agent traffic that understands MCP and A2A as well as LLM APIs; adds auth, rate limits and OTel metrics/traces per tool call. |
 | 🟢 [Agent Router (Envoy AI Gateway)](https://github.com/theagentrouter/agent-router) | 2.6k | Apache-2.0 | Envoy Gateway extension for unified access to LLM providers with token-aware rate limiting and usage metrics. |
+| 🟢 [GoModel](https://github.com/ENTERPILOT/GoModel) | 1.5k | MIT | Self-hosted Go AI gateway with OpenAI-, Anthropic- and Gemini-compatible APIs, usage and cost tracking, budgets and caching. |
 | 🟢 [otari](https://github.com/mozilla-ai/otari) | 1.2k | Apache-2.0 | Self-hosted gateway from Mozilla.ai: one OpenAI- and Anthropic-compatible endpoint for 40+ providers, with virtual keys, budgets checked before dispatch and usage tracking. |
 | 🟢 [Apache APISIX](https://github.com/apache/apisix) | 17.5k | Apache-2.0 | API gateway with AI proxy plugins for LLM routing, rate limiting and token metrics. |
 | 🟢 [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) | 7.0k | Apache-2.0 | Routing layer that picks a model per request based on its content. |
