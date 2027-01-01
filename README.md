@@ -277,6 +277,7 @@ Route to many providers through one endpoint; get logging, cost tracking & cachi
 | 🟠 [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | - | commercial | Managed AI gateway with analytics/logging/caching (no OSS repo). |
 | 🟠 [OpenRouter](https://openrouter.ai/docs/quickstart) | - | commercial | Unified API/marketplace routing to many LLMs with usage analytics. |
 | 🟠 [Routara](https://routara.ai/docs/provider-failover) | - | commercial | Hosted LLM gateway with same-model provider failover, tool argument checks and request-level settlement records. |
+| 🟠 [Infron](https://infron.ai/docs/routing-and-gateway/inference-provider-routing) | - | commercial | Lets callers order providers for a model and choose whether a retry can switch service tiers. |
 | 🟠 [Standard Compute](https://standardcompute.com) | - | commercial | Hosted OpenAI-compatible gateway for coding agents and teams: routes each request to the cheapest capable model with provider fallback, opt-in Europe/US region rules (company, team or key), no prompt training or storage, per-developer keys with monthly budgets and an audit log (no OSS repo). |
 | 🟠 [Vidai Control Room](https://docs.vidaicontrol.com/) | - | commercial | Gateway run inside your own network: a log and cost of every call by team, agent or key, with budgets, PII masking and model rules. |
 | 🟢 [Bifrost](https://github.com/maximhq/bifrost) | 10.7k | Apache-2.0 | Fast AI gateway routing to 1,000+ models with logging, cost tracking & governance. |
