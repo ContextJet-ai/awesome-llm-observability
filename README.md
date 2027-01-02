@@ -251,7 +251,7 @@ Check an MCP server before an agent depends on it: call it by hand, test it agai
 | 🟢 [MCP-Universe](https://github.com/SalesforceAIResearch/MCP-Universe) | 610 | Apache-2.0 | Salesforce framework for building agents and benchmarking them on tasks that use MCP servers. |
 | 🟢 [MCP-Atlas](https://github.com/scaleapi/mcp-atlas) | 169 | MIT | Scale AI benchmark of 500 tool-use tasks across 36 real MCP servers in a Docker sandbox, scored by an LLM judge with per-task failure diagnostics. |
 | 🟢 [MCP Conformance](https://github.com/modelcontextprotocol/conformance) | 163 | Apache-2.0 / MIT | Official suite that tests MCP clients and servers against a version of the specification. |
-
+| 🟢 [vitest-mcp-conformance](https://github.com/vovanmix-oss/vitest-mcp-conformance) | 1 | MIT | Vitest test harness for MCP servers validating JSON-RPC protocol conformance, tool schemas, error handling, and response contracts over stdio or HTTP. |
 ## Prompt Management & Experimentation
 
 | Tool | ⭐ | License | Description |
